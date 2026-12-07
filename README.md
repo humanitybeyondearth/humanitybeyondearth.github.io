@@ -15,7 +15,11 @@ An independent international scientific initiative in formation, founded in 2026
 
 The website is a self-contained, responsive static HTML page at `index.html`. It uses no external scripts, tracking services, paid APIs or database. Contact and contributor inquiries use email links.
 
-To publish with GitHub Pages, an administrator must open Settings > Pages, choose Deploy from a branch, select main and /(root), then save. The repository is named humanitybeyondearth rather than humanitybeyondearth.github.io, so the expected project-site URL is https://humanitybeyondearth.github.io/humanitybeyondearth/ (verify after deployment).
+To publish with GitHub Pages, an administrator must open Settings > Pages, choose Deploy from a branch, select main and /(root), then save. The organization site is https://humanitybeyondearth.github.io/. GitHub Pages was enabled and the initial deployment reported success.
+
+## Brand assets
+
+Reusable vector logo assets are in `assets/hbe-mark.svg` and `assets/hbe-lockup.svg`. The visual identity is provisional pending founder review and trademark clearance.
 
 ## Contributions
 
