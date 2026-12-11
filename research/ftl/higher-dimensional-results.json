@@ -1,0 +1,59 @@
+{
+  "L_ly": 4.37,
+  "rows": [
+    {
+      "k_per_ly": 0,
+      "lightTravelDays": 1596.1425,
+      "effectiveSpeed_c": 1,
+      "depth_ly": 0,
+      "ricciNullContraction_per_ly2": 0
+    },
+    {
+      "k_per_ly": 0.1,
+      "lightTravelDays": 1583.7072761610063,
+      "effectiveSpeed_c": 1.0078519711478104,
+      "depth_ly": 0.23318805496507367,
+      "ricciNullContraction_per_ly2": -0.010000000000000002
+    },
+    {
+      "k_per_ly": 1,
+      "lightTravelDays": 1112.8698916884214,
+      "effectiveSpeed_c": 1.4342579594622409,
+      "depth_ly": 0.8767020241340742,
+      "ricciNullContraction_per_ly2": -1
+    },
+    {
+      "k_per_ly": 10,
+      "lightTravelDays": 275.9735011292814,
+      "effectiveSpeed_c": 5.7836802934651255,
+      "depth_ly": 0.3085247116651519,
+      "ricciNullContraction_per_ly2": -100
+    },
+    {
+      "k_per_ly": 100,
+      "lightTravelDays": 44.41395024215461,
+      "effectiveSpeed_c": 35.93786392107616,
+      "depth_ly": 0.05386796487329944,
+      "ricciNullContraction_per_ly2": -10000
+    },
+    {
+      "k_per_ly": 1000,
+      "lightTravelDays": 6.123429647701758,
+      "effectiveSpeed_c": 260.66152333424185,
+      "depth_ly": 0.00768937121225872,
+      "ricciNullContraction_per_ly2": -1000000
+    }
+  ],
+  "checks": {
+    "flat": true,
+    "monotone": true,
+    "geodesicQuadrature": true,
+    "convergence": true,
+    "necViolation": true
+  },
+  "quadrature": {
+    "n1": 0.7555742673075935,
+    "n2": 0.755574267295227
+  },
+  "scope": "Static 5D product metric with hyperbolic (x,y) sector; test particles assumed free to access bulk; NEC violated in Einstein gravity; no source or ship construction."
+}
