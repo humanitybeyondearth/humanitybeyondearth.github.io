@@ -1,0 +1,107 @@
+{
+  "profiles": [
+    {
+      "a": 0,
+      "maximumCoordinateSpeed_c": 1,
+      "minBulkNEC_kappaR2": 0,
+      "minBulkDEC_kappaR2": 0,
+      "shellNEC_kappaR": 0
+    },
+    {
+      "a": 0.25,
+      "maximumCoordinateSpeed_c": 1.25,
+      "minBulkNEC_kappaR2": 0,
+      "minBulkDEC_kappaR2": 0,
+      "shellNEC_kappaR": -0.4
+    },
+    {
+      "a": 0.5,
+      "maximumCoordinateSpeed_c": 1.5,
+      "minBulkNEC_kappaR2": 0,
+      "minBulkDEC_kappaR2": 0,
+      "shellNEC_kappaR": -0.6666666666666666
+    },
+    {
+      "a": 1,
+      "maximumCoordinateSpeed_c": 2,
+      "minBulkNEC_kappaR2": 1.1102230246251565e-16,
+      "minBulkDEC_kappaR2": 0,
+      "shellNEC_kappaR": -1
+    },
+    {
+      "a": 1.5,
+      "maximumCoordinateSpeed_c": 2.5,
+      "minBulkNEC_kappaR2": 1.1102230246251565e-16,
+      "minBulkDEC_kappaR2": -1,
+      "shellNEC_kappaR": -1.2
+    },
+    {
+      "a": 2,
+      "maximumCoordinateSpeed_c": 3,
+      "minBulkNEC_kappaR2": 1.1102230246251565e-16,
+      "minBulkDEC_kappaR2": -2,
+      "shellNEC_kappaR": -1.3333333333333333
+    }
+  ],
+  "paths": [
+    {
+      "L_over_R": 1,
+      "trialTime_c_over_R": 1,
+      "achievableNullPathSpeed_c": 1,
+      "optimalTrialTheta": 0
+    },
+    {
+      "L_over_R": 3,
+      "trialTime_c_over_R": 3,
+      "achievableNullPathSpeed_c": 1,
+      "optimalTrialTheta": 0
+    },
+    {
+      "L_over_R": 5,
+      "trialTime_c_over_R": 4.9183991522807835,
+      "achievableNullPathSpeed_c": 1.0165909364394259,
+      "optimalTrialTheta": 1.5707963267948966
+    },
+    {
+      "L_over_R": 10,
+      "trialTime_c_over_R": 7.4183991522807835,
+      "achievableNullPathSpeed_c": 1.347999722679455,
+      "optimalTrialTheta": 1.5707963267948966
+    },
+    {
+      "L_over_R": 100,
+      "trialTime_c_over_R": 52.418399152280784,
+      "achievableNullPathSpeed_c": 1.907727088526489,
+      "optimalTrialTheta": 1.5707963267948966
+    },
+    {
+      "L_over_R": 1000,
+      "trialTime_c_over_R": 502.41839915228076,
+      "achievableNullPathSpeed_c": 1.9903729674058066,
+      "optimalTrialTheta": 1.5707963267948966
+    }
+  ],
+  "smoothFullSphere": [
+    {
+      "theta": 0,
+      "externalNEC_kappaR2": 2
+    },
+    {
+      "theta": 1.5707963267948966,
+      "externalNEC_kappaR2": 6.123233995736766e-17
+    },
+    {
+      "theta": 3.141592653589793,
+      "externalNEC_kappaR2": -0.6666666666666666
+    }
+  ],
+  "checks": {
+    "bulkNEC": true,
+    "bulkDECRange": true,
+    "shellViolation": true,
+    "smoothClosureViolation": true,
+    "trialSpeedBound": true,
+    "resolution": true
+  },
+  "scope": "Static six-dimensional spherical-cap toy model. Trial paths give upper bounds on minimum null travel time; not geodesic optimization or physical starship. Boundary violates NEC."
+}
