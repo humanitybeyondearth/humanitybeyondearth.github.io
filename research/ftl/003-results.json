@@ -1,0 +1,99 @@
+{
+  "casimir": [
+    {
+      "d": 0.000001,
+      "density": -0.0004333752574825846,
+      "energyArea": -4.3337525748258456e-10,
+      "platesArea": 136610787167.99628,
+      "plateToVacuumRatio": 315225165279506200000,
+      "areaRequired": 4.4696812205030016e+52,
+      "plateMass": 6.793915455164562e+46
+    },
+    {
+      "d": 1e-7,
+      "density": -4.333752574825845,
+      "energyArea": -4.333752574825845e-7,
+      "platesArea": 136610787167.99628,
+      "plateToVacuumRatio": 315225165279506240,
+      "areaRequired": 4.4696812205030025e+49,
+      "plateMass": 6.793915455164563e+43
+    },
+    {
+      "d": 1e-8,
+      "density": -43337.52574825844,
+      "energyArea": -0.0004333752574825844,
+      "platesArea": 136610787167.99628,
+      "plateToVacuumRatio": 315225165279506.3,
+      "areaRequired": 4.469681220503003e+46,
+      "plateMass": 6.793915455164565e+40
+    },
+    {
+      "d": 1e-9,
+      "density": -433375257.48258436,
+      "energyArea": -0.4333752574825844,
+      "platesArea": 136610787167.99628,
+      "plateToVacuumRatio": 315225165279.50635,
+      "areaRequired": 4.469681220503004e+43,
+      "plateMass": 6.793915455164565e+37
+    },
+    {
+      "d": 1e-10,
+      "density": -4333752574825.8438,
+      "energyArea": -433.3752574825844,
+      "platesArea": 136610787167.99628,
+      "plateToVacuumRatio": 315225165.2795063,
+      "areaRequired": 4.469681220503003e+40,
+      "plateMass": 6.793915455164565e+34
+    }
+  ],
+  "magnets": [
+    {
+      "B": 10,
+      "density": 39788735.75131381,
+      "curvatureScale": 8.262717635200012e-36
+    },
+    {
+      "B": 100,
+      "density": 3978873575.1313815,
+      "curvatureScale": 8.262717635200015e-34
+    },
+    {
+      "B": 1000,
+      "density": 397887357513.1381,
+      "curvatureScale": 8.262717635200013e-32
+    }
+  ],
+  "supply": [
+    {
+      "source": "DT fusion",
+      "Jkg": 340000000000000,
+      "kg": 5.697203675884003e+28
+    },
+    {
+      "source": "perfect total mass conversion",
+      "Jkg": 89875517873681760,
+      "kg": 2.155257956369214e+26
+    }
+  ],
+  "wormhole": [
+    {
+      "r": 0.01,
+      "radialNEC": -4.815453886722423e+46
+    },
+    {
+      "r": 1,
+      "radialNEC": -4.815453886722423e+42
+    },
+    {
+      "r": 10,
+      "radialNEC": -4.815453886722423e+40
+    }
+  ],
+  "checks": {
+    "casimirScaling": true,
+    "allPlateRatiosAboveOne": true,
+    "magneticPositive": true,
+    "wormholeNECNegative": true
+  },
+  "notes": "Ideal perfect-conductor Casimir extrapolation; graphene is only an optimistic mass proxy, not a perfect conductor. Ignores supports, no physical source matched to warp stress tensor. Wormhole assumes static Morris-Thorne throat b'=0, finite redshift. Positive energy equivalences are not a fuel budget."
+}
