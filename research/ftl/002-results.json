@@ -1,0 +1,157 @@
+{
+  "constants": {
+    "c": 299792458,
+    "G": 6.6743e-11,
+    "hbar": 1.054571817e-34,
+    "beta": 1.1,
+    "a": 1,
+    "b": 10,
+    "L": 1
+  },
+  "sphere": 1.9370492498005612e+43,
+  "ellipsoids": [
+    {
+      "transverseAspect": 0.1,
+      "energy": 1.9370492498005612e+43,
+      "note": "equal y,z scaling; fixed x scale"
+    },
+    {
+      "transverseAspect": 0.5,
+      "energy": 1.9370492498005612e+43,
+      "note": "equal y,z scaling; fixed x scale"
+    },
+    {
+      "transverseAspect": 1,
+      "energy": 1.9370492498005612e+43,
+      "note": "equal y,z scaling; fixed x scale"
+    },
+    {
+      "transverseAspect": 2,
+      "energy": 1.9370492498005612e+43,
+      "note": "equal y,z scaling; fixed x scale"
+    },
+    {
+      "transverseAspect": 10,
+      "energy": 1.9370492498005612e+43,
+      "note": "equal y,z scaling; fixed x scale"
+    },
+    {
+      "transverseAspect": 100,
+      "energy": 1.9370492498005612e+43,
+      "note": "equal y,z scaling; fixed x scale"
+    }
+  ],
+  "cylinders": [
+    {
+      "B": 10,
+      "lower": 7.949810613432434e+42,
+      "smooth": 1.5806209723058261e+43
+    },
+    {
+      "B": 100,
+      "lower": 3.974905306716217e+42,
+      "smooth": 7.903104861529131e+42
+    },
+    {
+      "B": 1000,
+      "lower": 2.649936871144145e+42,
+      "smooth": 5.2687365743527546e+42
+    },
+    {
+      "B": 1000000,
+      "lower": 1.3249684355720725e+42,
+      "smooth": 2.6343682871763773e+42
+    },
+    {
+      "B": 1000000000000,
+      "lower": 6.6248421778603624e+41,
+      "smooth": 1.3171841435881887e+42
+    },
+    {
+      "B": 1e+26,
+      "lower": 3.0576194667047826e+41,
+      "smooth": 6.079311431945486e+41
+    }
+  ],
+  "horizon": 3.1859942111364203,
+  "rays": [
+    {
+      "v": 0.9,
+      "coarse": {
+        "crossed": true,
+        "x": 10.003472729122468,
+        "ct": 69.87999999999973
+      },
+      "fine": {
+        "crossed": true,
+        "x": 10.00147272426504,
+        "ct": 69.86000000000324
+      }
+    },
+    {
+      "v": 1,
+      "coarse": {
+        "crossed": false,
+        "x": 7.183926846413244,
+        "ct": 1000
+      },
+      "fine": {
+        "crossed": false,
+        "x": 7.183911381762005,
+        "ct": 1000
+      }
+    },
+    {
+      "v": 1.1,
+      "coarse": {
+        "crossed": false,
+        "x": 3.185994211136369,
+        "ct": 1000
+      },
+      "fine": {
+        "crossed": false,
+        "x": 3.1859942111363218,
+        "ct": 1000
+      }
+    },
+    {
+      "v": 2,
+      "coarse": {
+        "crossed": false,
+        "x": 1.8181818181818161,
+        "ct": 1000
+      },
+      "fine": {
+        "crossed": false,
+        "x": 1.8181818181818135,
+        "ct": 1000
+      }
+    }
+  ],
+  "casimir": -43337.52574825844,
+  "wormhole": [
+    {
+      "bprime": 0,
+      "radialNEC": -4.815453886722423e+42
+    },
+    {
+      "bprime": 0.9,
+      "radialNEC": -4.815453886722422e+41
+    },
+    {
+      "bprime": 0.999999,
+      "radialNEC": -4.8154538868608944e+36
+    }
+  ],
+  "checks": {
+    "quinticIntegral": true,
+    "axialIntegral": true,
+    "quadratureConvergence": true,
+    "subLightCrosses": true,
+    "superLightTrapped": true,
+    "rayConvergence": true,
+    "cylinderBound": true
+  },
+  "solarYears": 436144689.7520276,
+  "casimirGapSphere": 1.0681259163484516e+35
+}
