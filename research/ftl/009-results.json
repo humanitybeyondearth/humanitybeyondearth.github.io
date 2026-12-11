@@ -1,0 +1,129 @@
+{
+  "constants": {
+    "c": 299792458,
+    "G": 6.6743e-11,
+    "hbar": 1.054571817e-34,
+    "lp": 1.61625502392855e-35,
+    "C": 4.23,
+    "f": 0.01,
+    "referenceDistance_ly": 4.37
+  },
+  "rows": [
+    {
+      "epsilon": 2,
+      "throatNEC_Jm3": -9.630907773444846e+42,
+      "twoSidedLength_r0": 3.464101615137746,
+      "scaledLength": 4.898979485566344,
+      "scaledANECIntegral": 0.5553603672697941,
+      "ANEC_Jm2": -1.5128194554227534e+43,
+      "relGridError": 2.886579864025407e-15
+    },
+    {
+      "epsilon": 1,
+      "throatNEC_Jm3": -4.815453886722423e+42,
+      "twoSidedLength_r0": 4.591174298785277,
+      "scaledLength": 4.591174298785277,
+      "scaledANECIntegral": 0.6666666666666647,
+      "ANEC_Jm2": -1.284121036459309e+43,
+      "relGridError": 1.9984014443252818e-15
+    },
+    {
+      "epsilon": 0.1,
+      "throatNEC_Jm3": -4.815453886722423e+41,
+      "twoSidedLength_r0": 13.660278246701683,
+      "scaledLength": 4.319759273122881,
+      "scaledANECIntegral": 0.854637740945506,
+      "ANEC_Jm2": -5.2057018056492544e+42,
+      "relGridError": 9.769962616701378e-15
+    },
+    {
+      "epsilon": 0.001,
+      "throatNEC_Jm3": -4.8154538867224226e+39,
+      "twoSidedLength_r0": 135.6734594830001,
+      "scaledLength": 4.29037150000851,
+      "scaledANECIntegral": 0.8858947633560749,
+      "ANEC_Jm2": -5.3960921081204535e+41,
+      "relGridError": 6.439293542825908e-15
+    },
+    {
+      "epsilon": 0.000001,
+      "throatNEC_Jm3": -4.815453886722423e+36,
+      "twoSidedLength_r0": 4290.075495566525,
+      "scaledLength": 4.2900754955665255,
+      "scaledANECIntegral": 0.8862265931178254,
+      "ANEC_Jm2": -1.7070333169384015e+40,
+      "relGridError": 1.199040866595169e-14
+    },
+    {
+      "epsilon": 1e-30,
+      "throatNEC_Jm3": -4815453886722.423,
+      "twoSidedLength_r0": 4290075199271304,
+      "scaledLength": 4.290075199271304,
+      "scaledANECIntegral": 0.8862269254527497,
+      "ANEC_Jm2": -1.7070339570758027e+28,
+      "relGridError": 1.2434497875801753e-14
+    },
+    {
+      "epsilon": 1e-60,
+      "throatNEC_Jm3": -4.8154538867224225e-18,
+      "twoSidedLength_r0": 4.2900751992713044e+30,
+      "scaledLength": 4.290075199271304,
+      "scaledANECIntegral": 0.8862269254527497,
+      "ANEC_Jm2": -17070339570758.025,
+      "relGridError": 1.2434497875801753e-14
+    }
+  ],
+  "budgets": [
+    {
+      "r0_m": 0.01,
+      "epsilonMax": 2.7771542534278706e-56,
+      "minimumLengthLowerBound_m": 1.441508686461772e+26,
+      "lengthAtMaxEps_m": 2.5743340645738055e+26,
+      "minimumTimeLowerBound_years": 15236758838.43821,
+      "lengthAtMaxEps_ly": 27210732533.12491,
+      "ratioTo4_37ly": 3486672503.075105,
+      "NECAtMaxEps_Jm3": -1.3373258243696947e-9
+    },
+    {
+      "r0_m": 1,
+      "epsilonMax": 2.7771542534278703e-60,
+      "minimumLengthLowerBound_m": 1.441508686461772e+30,
+      "lengthAtMaxEps_m": 2.574334064573806e+30,
+      "minimumTimeLowerBound_years": 152367588384382.1,
+      "lengthAtMaxEps_ly": 272107325331249.1,
+      "ratioTo4_37ly": 34866725030751.05,
+      "NECAtMaxEps_Jm3": -1.3373258243696945e-17
+    },
+    {
+      "r0_m": 10,
+      "epsilonMax": 2.7771542534278708e-62,
+      "minimumLengthLowerBound_m": 1.441508686461772e+32,
+      "lengthAtMaxEps_m": 2.5743340645738053e+32,
+      "minimumTimeLowerBound_years": 15236758838438210,
+      "lengthAtMaxEps_ly": 27210732533124904,
+      "ratioTo4_37ly": 3486672503075105,
+      "NECAtMaxEps_Jm3": -1.337325824369695e-21
+    },
+    {
+      "r0_m": 100,
+      "epsilonMax": 2.7771542534278706e-64,
+      "minimumLengthLowerBound_m": 1.441508686461772e+34,
+      "lengthAtMaxEps_m": 2.5743340645738052e+34,
+      "minimumTimeLowerBound_years": 1523675883843820800,
+      "lengthAtMaxEps_ly": 2721073253312490500,
+      "ratioTo4_37ly": 348667250307510460,
+      "NECAtMaxEps_Jm3": -1.3373258243696946e-25
+    }
+  ],
+  "maxRadiusForNecessaryReferenceTiming_m": 1.693535955548685e-7,
+  "checks": {
+    "ellisLength": true,
+    "ellisANEC": true,
+    "convergence": true,
+    "longerForLessViolation": true,
+    "smallEpsLimit": true,
+    "bound": true,
+    "noReferenceShortcut": true
+  },
+  "scope": "Ultrastatic two-ended shape family, approximate short-sampling free scalar QEI only. External distance is a hypothetical timing target, no same-universe mouth embedding or physical quantum source."
+}
