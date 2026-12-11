@@ -1,0 +1,84 @@
+{
+  "rows": [
+    {
+      "eta": 0,
+      "externalTransverseSpeed": 0,
+      "externalLongitudinalSpeed": 0.7071067811865476,
+      "minSound2": 0,
+      "maxSound2": 1,
+      "staticSelfEnergy": 0.0880114263320923,
+      "lightConeSelfEnergy": 0.08801050386309146,
+      "ratioB1e6": 0.9191079944548038,
+      "relativeGridError": 0.000006334074036606907
+    },
+    {
+      "eta": 0.0001,
+      "externalTransverseSpeed": 0.01,
+      "externalLongitudinalSpeed": 0.7071421356417675,
+      "minSound2": 0.0001,
+      "maxSound2": 1,
+      "staticSelfEnergy": 0.08808847924348084,
+      "lightConeSelfEnergy": 0.08808755771503624,
+      "ratioB1e6": 0.9190429078849117,
+      "relativeGridError": 0.0000063394707601194256
+    },
+    {
+      "eta": 0.01,
+      "externalTransverseSpeed": 0.1,
+      "externalLongitudinalSpeed": 0.7106335201775947,
+      "minSound2": 0.01,
+      "maxSound2": 1,
+      "staticSelfEnergy": 0.09538562953127017,
+      "lightConeSelfEnergy": 0.09538479474088485,
+      "ratioB1e6": 0.9129205030998199,
+      "relativeGridError": 0.000006786887980281264
+    },
+    {
+      "eta": 0.1,
+      "externalTransverseSpeed": 0.31622776601683794,
+      "externalLongitudinalSpeed": 0.7416198487095663,
+      "minSound2": 0.1,
+      "maxSound2": 1,
+      "staticSelfEnergy": 0.14122893754956747,
+      "lightConeSelfEnergy": 0.14122854262100618,
+      "ratioB1e6": 0.876248373220528,
+      "relativeGridError": 0.000007822764728437903
+    },
+    {
+      "eta": 0.5,
+      "externalTransverseSpeed": 0.7071067811865476,
+      "externalLongitudinalSpeed": 0.8660254037844386,
+      "minSound2": 0.5,
+      "maxSound2": 1,
+      "staticSelfEnergy": 0.2106385987601626,
+      "lightConeSelfEnergy": 0.2106385389400134,
+      "ratioB1e6": 0.8260103395217354,
+      "relativeGridError": 0.000007211556096953231
+    },
+    {
+      "eta": 1,
+      "externalTransverseSpeed": 1,
+      "externalLongitudinalSpeed": 1,
+      "minSound2": 1,
+      "maxSound2": 1,
+      "staticSelfEnergy": 0.23945107643654567,
+      "lightConeSelfEnergy": 0.239451058275501,
+      "ratioB1e6": 0.8068087712465637,
+      "relativeGridError": 0.000006893788542905455
+    }
+  ],
+  "maxStressError": 1.1102230246251565e-15,
+  "maxShearError": 1.0092016111684643e-10,
+  "maxHessianError": 7.608273022707834e-8,
+  "checks": {
+    "background": true,
+    "stressShear": true,
+    "principalHessian": true,
+    "causalPrincipal": true,
+    "scalar005": true,
+    "tensor006": true,
+    "convergence": true,
+    "noExactLightCone": true
+  },
+  "scope": "Background-preserving hypothetical fluid-solid interpolation. Frozen-coefficient high-frequency principal symbol only; zero shear limit degenerate; no full coupled scalar/vector stability or physical matter."
+}
