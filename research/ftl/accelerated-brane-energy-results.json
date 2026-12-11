@@ -1,0 +1,53 @@
+{
+  "rows": [
+    {
+      "nullTarget": 2,
+      "optimalU": 0.7025499662745789,
+      "minGamma": 8.822620943170485,
+      "scanMinGamma": 8.822621030154279,
+      "energy_J": 703062108396956200000,
+      "DT_equivalent_kg": 2067829.7305792829,
+      "travelDays": 925.0962538339594,
+      "apparentSpeed_c": 1.7253799195326576,
+      "analyticError": 0
+    },
+    {
+      "nullTarget": 10,
+      "optimalU": 0.7070631403795802,
+      "minGamma": 90.0093898925318,
+      "scanMinGamma": 90.00939038165534,
+      "energy_J": 7.999765012211751e+21,
+      "DT_equivalent_kg": 23528720.62415221,
+      "travelDays": 171.90739236114723,
+      "apparentSpeed_c": 9.284897397819782,
+      "analyticError": 2.220446049250313e-16
+    },
+    {
+      "nullTarget": 100,
+      "optimalU": 0.7071066145941957,
+      "minGamma": 1456.8002226912567,
+      "scanMinGamma": 1456.8002229462109,
+      "energy_J": 1.3084079893499794e+23,
+      "DT_equivalent_kg": 384825879.2205822,
+      "travelDays": 16.720871750299416,
+      "apparentSpeed_c": 95.45809117107893,
+      "analyticError": 1.1102230246251565e-16
+    },
+    {
+      "nullTarget": 1000,
+      "optimalU": 0.707106780283386,
+      "minGamma": 19785.3991016344,
+      "scanMinGamma": 19785.39910527268,
+      "energy_J": 1.778133115078996e+24,
+      "DT_equivalent_kg": 5229803279.644106,
+      "travelDays": 1.6520605874133465,
+      "apparentSpeed_c": 966.1525201682232,
+      "analyticError": 2.220446049250313e-16
+    }
+  ],
+  "checks": {
+    "analytic": true,
+    "grid": true
+  },
+  "scope": "Fixed accelerated-brane background, no source or access solution; minimum launch energy only within straight geodesic family at fixed R and L; ignores infrastructure and braking."
+}
