@@ -1,0 +1,15 @@
+{
+  "a": 1,
+  "points": 2001,
+  "maxStressError": 1.27675647831893e-15,
+  "maxEomError": 4.440892098500626e-16,
+  "minKinetic": 1.59983160690298e-9,
+  "maxFD": 6.058429313782199e-10,
+  "checks": {
+    "positiveKinetic": true,
+    "stressMatch": true,
+    "radialEom": true,
+    "finiteDifference": true
+  },
+  "scope": "Reconstructed classical nonlinear sigma model, not Standard Model matter. Positive target metric implies conventional principal kinetic sign locally, not full stability."
+}
