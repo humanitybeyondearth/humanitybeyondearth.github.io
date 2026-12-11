@@ -1,0 +1,83 @@
+{
+  "compact": [
+    {
+      "spacetimeDimensions": 5,
+      "N": 128,
+      "minimumNullRicci_R2": -2.396394168209327,
+      "maximumNullRicci_R2": 2.396394168209327,
+      "relativeWeightedIntegral": 3.170519051898382e-17,
+      "localCoordinateSpeedRatio": 100.00000000000004
+    },
+    {
+      "spacetimeDimensions": 6,
+      "N": 128,
+      "minimumNullRicci_R2": -2.396394168209327,
+      "maximumNullRicci_R2": 2.396394168209327,
+      "relativeWeightedIntegral": -2.659944105669649e-16,
+      "localCoordinateSpeedRatio": 100.00000000000004
+    },
+    {
+      "spacetimeDimensions": 5,
+      "N": 256,
+      "minimumNullRicci_R2": -2.396741199342025,
+      "maximumNullRicci_R2": 2.396741199342025,
+      "relativeWeightedIntegral": -5.660713885058755e-17,
+      "localCoordinateSpeedRatio": 100.00000000000004
+    },
+    {
+      "spacetimeDimensions": 6,
+      "N": 256,
+      "minimumNullRicci_R2": -2.396741199342025,
+      "maximumNullRicci_R2": 2.396741199342025,
+      "relativeWeightedIntegral": -3.0429185492582565e-16,
+      "localCoordinateSpeedRatio": 100.00000000000004
+    }
+  ],
+  "bulk": [
+    {
+      "z": 3.128476512874781e-10,
+      "N": 256,
+      "braneDistance_ly": 4.369999999692394,
+      "fractionalHorizonGain": 1.2886506238106099e-29,
+      "lowZApprox": 1.28867030684343e-29,
+      "approxTimeGain_s": 1.7771357043396077e-21
+    },
+    {
+      "z": 3.128476512874781e-10,
+      "N": 512,
+      "braneDistance_ly": 4.369999999692394,
+      "fractionalHorizonGain": 1.2886653714716736e-29,
+      "lowZApprox": 1.28867030684343e-29,
+      "approxTimeGain_s": 1.777156042354076e-21
+    },
+    {
+      "z": 0.01,
+      "N": 256,
+      "braneDistance_ly": 139369639.80163717,
+      "fractionalHorizonGain": 1.3371257791107696e-14,
+      "lowZApprox": 1.3166672219215375e-14,
+      "approxTimeGain_s": 58.8090828635133
+    },
+    {
+      "z": 0.01,
+      "N": 512,
+      "braneDistance_ly": 139369639.79973486,
+      "fractionalHorizonGain": 1.3371410813881144e-14,
+      "lowZApprox": 1.3166672219215375e-14,
+      "approxTimeGain_s": 58.80975588308788
+    }
+  ],
+  "checks": {
+    "weightedIntegral": true,
+    "negativeRicci": true,
+    "positiveBulkGain": true,
+    "lowZAgreement": true,
+    "bulkConvergence": true
+  },
+  "assumptions": {
+    "H0_km_s_Mpc": 70,
+    "Omega_m": 0.3,
+    "ell_Mpc": 0.535,
+    "comment": "Illustrative Hubble-flow brane; not actual Alpha Centauri. ell is historical model-specific 68% observational limit, not a confirmed physical size. Horizon gain not measured ship transit speed."
+  }
+}
