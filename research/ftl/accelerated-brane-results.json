@@ -1,0 +1,100 @@
+{
+  "L_ly": 4.37,
+  "vehicleMass_kg": 1000,
+  "rows": [
+    {
+      "targetNullSpeed_c": 2,
+      "R_m": 4747052734424771,
+      "braneProperAcceleration_m_s2": 18.932909091554997,
+      "braneAcceleration_g": 1.930619435949585,
+      "massiveSpeed_c": 1.9097104646184409,
+      "massiveTravelDays": 835.803400343679,
+      "bulkInertialSpeed_c": 0.9,
+      "maximumDepth_ly": 1.9773230424998705,
+      "launchGamma": 11.334844483923588,
+      "launchKineticEnergy_J": 928849500136595800000,
+      "maxNormErr": 6.661338147750939e-16,
+      "maxEndpointErr": 0
+    },
+    {
+      "targetNullSpeed_c": 10,
+      "R_m": 459379803619471.1,
+      "braneProperAcceleration_m_s2": 195.6453400117922,
+      "braneAcceleration_g": 19.95027252036039,
+      "massiveSpeed_c": 9.77126748489207,
+      "massiveTravelDays": 163.350609577303,
+      "bulkInertialSpeed_c": 0.9,
+      "maximumDepth_ly": 2.3797068197879763,
+      "launchGamma": 114.72861438273364,
+      "launchKineticEnergy_J": 1.0221418114704436e+22,
+      "maxNormErr": 7.771561172376096e-16,
+      "maxEndpointErr": 0
+    },
+    {
+      "targetNullSpeed_c": 100,
+      "R_m": 28379602777366.426,
+      "braneProperAcceleration_m_s2": 3166.905420725626,
+      "braneAcceleration_g": 322.9344802481608,
+      "massiveSpeed_c": 98.57415996627198,
+      "massiveTravelDays": 16.192301314524357,
+      "bulkInertialSpeed_c": 0.9,
+      "maximumDepth_ly": 2.42477990460539,
+      "launchGamma": 1856.738832381331,
+      "launchKineticEnergy_J": 1.6678548859857362e+23,
+      "maxNormErr": 5.551115123125783e-16,
+      "maxEndpointErr": 1.376428708549561e-16
+    },
+    {
+      "targetNullSpeed_c": 1000,
+      "R_m": 2089591019034.6199,
+      "braneProperAcceleration_m_s2": 43011.05673549639,
+      "braneAcceleration_g": 4385.90718904992,
+      "massiveSpeed_c": 989.461904135065,
+      "massiveTravelDays": 1.6131419444544082,
+      "bulkInertialSpeed_c": 0.9,
+      "maximumDepth_ly": 2.4275569178797385,
+      "launchGamma": 25217.121455624623,
+      "launchKineticEnergy_J": 2.2663119745899208e+24,
+      "maxNormErr": 6.661338147750939e-16,
+      "maxEndpointErr": 0
+    }
+  ],
+  "smooth": [
+    {
+      "epsilonOverR": 0.1,
+      "minPressure_kappaR2": 0.00042905349712045666,
+      "maxPressure_kappaR2": 10,
+      "integralLapseSecondDerivative": 1.9975046777557026,
+      "energyDensity": 0,
+      "NEC": true,
+      "DEC": false
+    },
+    {
+      "epsilonOverR": 0.01,
+      "minPressure_kappaR2": 0.01046273698054154,
+      "maxPressure_kappaR2": 99.99999999999999,
+      "integralLapseSecondDerivative": 1.9975046777557022,
+      "energyDensity": 0,
+      "NEC": true,
+      "DEC": false
+    },
+    {
+      "epsilonOverR": 0.001,
+      "minPressure_kappaR2": 0.12220771079255635,
+      "maxPressure_kappaR2": 1000,
+      "integralLapseSecondDerivative": 1.9975046777556729,
+      "energyDensity": 0,
+      "NEC": true,
+      "DEC": false
+    }
+  ],
+  "checks": {
+    "nullTarget": true,
+    "massiveSlowerThanNull": true,
+    "timelikeNorm": true,
+    "returnToBrane": true,
+    "positivePressure": true,
+    "thinWallJump": true
+  },
+  "scope": "Fixed Rindler-type background, inertial bulk geodesics with artificial brane coupling assumed. Brane observers uniformly accelerated; no demonstrated ordinary inertial endpoints, gravity localization, or controllable physical source. Launch energy is local test-body kinetic energy only; not total infrastructure energy."
+}
