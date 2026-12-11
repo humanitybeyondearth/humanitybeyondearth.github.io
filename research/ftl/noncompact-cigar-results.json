@@ -1,0 +1,131 @@
+{
+  "profiles": [
+    {
+      "a": 0.1,
+      "minimumDEC_normalizedBySechSquared": 0.10359016140490218,
+      "passesDEC": true
+    },
+    {
+      "a": 0.5,
+      "minimumDEC_normalizedBySechSquared": 0.17688388020730073,
+      "passesDEC": true
+    },
+    {
+      "a": 1,
+      "minimumDEC_normalizedBySechSquared": 0.19404565434637666,
+      "passesDEC": true
+    },
+    {
+      "a": 2,
+      "minimumDEC_normalizedBySechSquared": 0,
+      "passesDEC": true
+    },
+    {
+      "a": 2.1,
+      "minimumDEC_normalizedBySechSquared": -0.20000000000000018,
+      "passesDEC": false
+    },
+    {
+      "a": 3,
+      "minimumDEC_normalizedBySechSquared": -2,
+      "passesDEC": false
+    }
+  ],
+  "routes": [
+    {
+      "W": 1,
+      "Nt": 1.4337808304830273,
+      "distance": 2.510818604306906,
+      "time": 2.6924232056237964,
+      "gamma": 3.2893188143480727,
+      "apparentSpeed": 0.9325497563170737,
+      "R_for_4_37ly_m": 16466100774568162,
+      "depth_ly": 1.7404682251851913,
+      "travelDays": 1711.5896381804423,
+      "launchEnergy1000kg": 205753714017496170000,
+      "relativeConvergence": 7.634123235789048e-7
+    },
+    {
+      "W": 10,
+      "Nt": 10.306852821501208,
+      "distance": 18.615548376748375,
+      "time": 7.222475408405804,
+      "gamma": 23.6455420394057,
+      "apparentSpeed": 2.5774471111501276,
+      "R_for_4_37ly_m": 2220906487869988.2,
+      "depth_ly": 2.347500009969257,
+      "travelDays": 619.2726489304207,
+      "launchEnergy1000kg": 2.0352798183218188e+21,
+      "relativeConvergence": 1.9539925233402755e-14
+    },
+    {
+      "W": 100,
+      "Nt": 100.30685281944005,
+      "distance": 180.55886941046992,
+      "time": 11.780089771469719,
+      "gamma": 230.11970251818272,
+      "apparentSpeed": 15.32746124293269,
+      "R_for_4_37ly_m": 228974584855152.78,
+      "depth_ly": 2.420263271623366,
+      "travelDays": 104.13613022417279,
+      "launchEnergy1000kg": 2.059225191888558e+22,
+      "relativeConvergence": 1.3988810110276972e-14
+    },
+    {
+      "W": 1000,
+      "Nt": 1000.3068528194401,
+      "distance": 1800.5529903510433,
+      "time": 16.379816228695972,
+      "gamma": 2294.861307353239,
+      "apparentSpeed": 109.92510326194231,
+      "R_for_4_37ly_m": 22961497043815.2,
+      "depth_ly": 2.4270321525766407,
+      "travelDays": 14.520272918884835,
+      "launchEnergy1000kg": 2.0616197292877305e+23,
+      "relativeConvergence": 1.6635581800983346e-12
+    },
+    {
+      "W": 10000,
+      "Nt": 10000.30685281944,
+      "distance": 18000.552400620418,
+      "time": 20.98443487785877,
+      "gamma": 22942.2773557038,
+      "apparentSpeed": 857.8049637931052,
+      "R_for_4_37ly_m": 2296784634440.059,
+      "depth_ly": 2.427703274178064,
+      "travelDays": 1.8607289155125184,
+      "launchEnergy1000kg": 2.0618591830276477e+24,
+      "relativeConvergence": 3.642004570147961e-7
+    }
+  ],
+  "cutoffs": [
+    {
+      "W": 10,
+      "kineticTimeIntegral": 2.3328089964825574,
+      "kineticSpaceIntegral": 52.615607542043705
+    },
+    {
+      "W": 100,
+      "kineticTimeIntegral": 4.608234015858691,
+      "kineticSpaceIntegral": 5030.232361270404
+    },
+    {
+      "W": 1000,
+      "kineticTimeIntegral": 6.908062084731879,
+      "kineticSpaceIntegral": 500306.39989876654
+    },
+    {
+      "W": 10000,
+      "kineticTimeIntegral": 9.210371056787343,
+      "kineticSpaceIntegral": 50003068.07527372
+    }
+  ],
+  "checks": {
+    "DEC": true,
+    "convergence": true,
+    "superluminal": true,
+    "timelike": true,
+    "kineticDivergence": true
+  },
+  "scope": "Exact effective Einstein tensor, test massive geodesics; no microphysical source, finite compactification or known matter access."
+}
