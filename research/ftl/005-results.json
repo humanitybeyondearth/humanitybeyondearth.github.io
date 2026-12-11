@@ -1,0 +1,205 @@
+{
+  "eps": 0.01,
+  "Bvals": [
+    100,
+    10000,
+    1000000
+  ],
+  "rows": [
+    {
+      "q": 0.00001,
+      "bulkSelfEnergy": 0.06262800385712534,
+      "n": 3868,
+      "relativeGridError": 0.000006313237142174799,
+      "relativeOuterError": 3.262183856378442e-10,
+      "normalizedResponse": [
+        {
+          "B": 100,
+          "ratio": 1.5967295438768375e-7
+        },
+        {
+          "B": 10000,
+          "ratio": 0.000015967043037779844
+        },
+        {
+          "B": 1000000,
+          "ratio": 0.0015941843172272553
+        }
+      ]
+    },
+    {
+      "q": 0.0001,
+      "bulkSelfEnergy": 0.0731811657469662,
+      "n": 3407,
+      "relativeGridError": 0.000006320873289000772,
+      "relativeOuterError": 8.53225157193549e-10,
+      "normalizedResponse": [
+        {
+          "B": 100,
+          "ratio": 0.00001366453137582165
+        },
+        {
+          "B": 10000,
+          "ratio": 0.0013646071126282532
+        },
+        {
+          "B": 1000000,
+          "ratio": 0.12021952217428165
+        }
+      ]
+    },
+    {
+      "q": 0.001,
+      "bulkSelfEnergy": 0.0880114263320923,
+      "n": 2947,
+      "relativeGridError": 0.000006334074036606907,
+      "relativeOuterError": 4.3342063271722964e-10,
+      "normalizedResponse": [
+        {
+          "B": 100,
+          "ratio": 0.0011349265828826743
+        },
+        {
+          "B": 10000,
+          "ratio": 0.1020289202415745
+        },
+        {
+          "B": 1000000,
+          "ratio": 0.9191079944548038
+        }
+      ]
+    },
+    {
+      "q": 0.01,
+      "bulkSelfEnergy": 0.11036781974106791,
+      "n": 2486,
+      "relativeGridError": 0.000006374280395515797,
+      "relativeOuterError": 1.166723051504448e-9,
+      "normalizedResponse": [
+        {
+          "B": 100,
+          "ratio": 0.08307868350121933
+        },
+        {
+          "B": 10000,
+          "ratio": 0.9006024690387684
+        },
+        {
+          "B": 1000000,
+          "ratio": 0.9988975385652383
+        }
+      ]
+    },
+    {
+      "q": 0.1,
+      "bulkSelfEnergy": 0.14738589318158352,
+      "n": 2026,
+      "relativeGridError": 0.000006472810069491075,
+      "relativeOuterError": 6.532800966851937e-10,
+      "normalizedResponse": [
+        {
+          "B": 100,
+          "ratio": 0.8715463611175335
+        },
+        {
+          "B": 10000,
+          "ratio": 0.9985283101314418
+        },
+        {
+          "B": 1000000,
+          "ratio": 0.9999852616279046
+        }
+      ]
+    },
+    {
+      "q": 1,
+      "bulkSelfEnergy": 0.21506083589077665,
+      "n": 1565,
+      "relativeGridError": 0.000006540488833861602,
+      "relativeOuterError": 1.8647866584231565e-9,
+      "normalizedResponse": [
+        {
+          "B": 100,
+          "ratio": 0.9978540068319376
+        },
+        {
+          "B": 10000,
+          "ratio": 0.9999784943789125
+        },
+        {
+          "B": 1000000,
+          "ratio": 0.9999997849392103
+        }
+      ]
+    },
+    {
+      "q": 10,
+      "bulkSelfEnergy": 0.40627436681258317,
+      "n": 1105,
+      "relativeGridError": 0.000006829162165100655,
+      "relativeOuterError": 1.314733433233073e-9,
+      "normalizedResponse": [
+        {
+          "B": 100,
+          "ratio": 0.9999593742138403
+        },
+        {
+          "B": 10000,
+          "ratio": 0.9999995937257983
+        },
+        {
+          "B": 1000000,
+          "ratio": 0.9999999959372564
+        }
+      ]
+    }
+  ],
+  "norm": [
+    {
+      "W": 1,
+      "It": 0.3603148926185852,
+      "Ix": 0.5278637349302996,
+      "speedB1e6": 1.0000000837743874,
+      "BForRelativeSpeed1e15": 83774421155856.81
+    },
+    {
+      "W": 10,
+      "It": 2.3328089964825574,
+      "Ix": 52.615607542043705,
+      "speedB1e6": 1.0000251410245873,
+      "BForRelativeSpeed1e15": 25141399272780560
+    },
+    {
+      "W": 100,
+      "It": 4.608234015858691,
+      "Ix": 5030.232361270404,
+      "speedB1e6": 1.0025096513092076,
+      "BForRelativeSpeed1e15": 2512812063627271000
+    },
+    {
+      "W": 1000,
+      "It": 6.908062084731879,
+      "Ix": 500306.39989876654,
+      "speedB1e6": 1.2248657215224068,
+      "BForRelativeSpeed1e15": 250149745918340760000
+    },
+    {
+      "W": 10000,
+      "It": 9.210371056787343,
+      "Ix": 50003068.07527372,
+      "speedB1e6": 7.141610345182543,
+      "BForRelativeSpeed1e15": 2.5001529432451324e+22
+    }
+  ],
+  "checks": {
+    "priorIt": true,
+    "priorIx": true,
+    "positive": true,
+    "grid": true,
+    "outer": true,
+    "inducedImproves": true,
+    "infraredLeakage": true,
+    "shortScaleRecovery": true
+  },
+  "scope": "Static scalar annulus diagnostic; dimensionless q=kR, positive ring-localized kinetic coefficient B; not a tensor perturbation or physical brane source."
+}
