@@ -1,0 +1,211 @@
+{
+  "pstar": 0.15470053837925168,
+  "ustar": 0.21132486540518708,
+  "vstar": -0.3660254037844386,
+  "grid": {
+    "tested": 1442401,
+    "accepted": 652909,
+    "min": -0.15333333333333338,
+    "best": [
+      0.18999999999999995,
+      -0.3433333333333333
+    ]
+  },
+  "affineCases": [
+    {
+      "name": "constant cylinder",
+      "u": 0,
+      "v": 0,
+      "radialNEC_coefficient": 0,
+      "spatialWeightExponent": 0,
+      "integrals": [
+        {
+          "L": 10,
+          "Ix": 9.000000000000002
+        },
+        {
+          "L": 100,
+          "Ix": 99.00000000000004
+        },
+        {
+          "L": 10000,
+          "Ix": 9999.00000000001
+        },
+        {
+          "L": 100000000,
+          "Ix": 99999999.00000018
+        }
+      ]
+    },
+    {
+      "name": "flat radial plane",
+      "u": 0,
+      "v": 1,
+      "radialNEC_coefficient": 0,
+      "spatialWeightExponent": 1,
+      "integrals": [
+        {
+          "L": 10,
+          "Ix": 49.50000000000002
+        },
+        {
+          "L": 100,
+          "Ix": 4999.500000000005
+        },
+        {
+          "L": 10000,
+          "Ix": 49999999.50000009
+        },
+        {
+          "L": 100000000,
+          "Ix": 5000000000000017
+        }
+      ]
+    },
+    {
+      "name": "extremal radial-NEC tail",
+      "u": 0.21132486540518708,
+      "v": -0.3660254037844386,
+      "radialNEC_coefficient": -2.7755575615628914e-17,
+      "spatialWeightExponent": -0.15470053837925152,
+      "integrals": [
+        {
+          "L": 10,
+          "Ix": 7.101917791572847
+        },
+        {
+          "L": 100,
+          "Ix": 56.83840428860843
+        },
+        {
+          "L": 10000,
+          "Ix": 2844.504801301197
+        },
+        {
+          "L": 100000000,
+          "Ix": 6845182.40784232
+        }
+      ]
+    },
+    {
+      "name": "shrinking circumference",
+      "u": 0.25,
+      "v": -0.2,
+      "radialNEC_coefficient": 0.3225,
+      "spatialWeightExponent": 0.04999999999999999,
+      "integrals": [
+        {
+          "L": 10,
+          "Ix": 9.733509088590129
+        },
+        {
+          "L": 100,
+          "Ix": 118.94527731373024
+        },
+        {
+          "L": 10000,
+          "Ix": 15093.268499629663
+        },
+        {
+          "L": 100000000,
+          "Ix": 239227278.23900798
+        }
+      ]
+    },
+    {
+      "name": "convergent but radial NEC violation",
+      "u": -0.2,
+      "v": -1,
+      "radialNEC_coefficient": -2.72,
+      "spatialWeightExponent": -1.2,
+      "integrals": [
+        {
+          "L": 10,
+          "Ix": 1.845213277599034
+        },
+        {
+          "L": 100,
+          "Ix": 3.009464147232514
+        },
+        {
+          "L": 10000,
+          "Ix": 4.2075534037694435
+        },
+        {
+          "L": 100000000,
+          "Ix": 4.874405678424522
+        }
+      ]
+    }
+  ],
+  "smoothCases": [
+    {
+      "name": "flat external, cigar",
+      "a": 0,
+      "b": 0,
+      "d": 0,
+      "affineComplete": true,
+      "finiteIx": false,
+      "minRadial": 3.460413610660722e-17,
+      "minExternal": 0
+    },
+    {
+      "name": "localized Lorentz-symmetric warp",
+      "a": -1,
+      "b": -1,
+      "d": 0,
+      "affineComplete": false,
+      "finiteIx": true,
+      "minRadial": 1.730206805330361e-17,
+      "minExternal": 0
+    },
+    {
+      "name": "time warp with growing spatial scale",
+      "a": 2,
+      "b": 1,
+      "d": 4,
+      "affineComplete": true,
+      "finiteIx": true,
+      "minRadial": -21,
+      "minExternal": 0.9999999999999996
+    },
+    {
+      "name": "time warp with decreasing spatial scale",
+      "a": 1,
+      "b": -1,
+      "d": 1,
+      "affineComplete": true,
+      "finiteIx": true,
+      "minRadial": -8,
+      "minExternal": -6
+    }
+  ],
+  "old": [
+    {
+      "W": 10,
+      "Ix": 52.615607542043705
+    },
+    {
+      "W": 100,
+      "Ix": 5030.232361270404
+    },
+    {
+      "W": 1000,
+      "Ix": 500306.39989876654
+    },
+    {
+      "W": 10000,
+      "Ix": 50003068.07527372
+    }
+  ],
+  "checks": {
+    "ellipseExtremum": true,
+    "gridBound": true,
+    "affineNEC": true,
+    "divergentExtremal": true,
+    "convergentCounterexampleViolatesNEC": true,
+    "completeSmoothLocalizationViolatesNEC": true,
+    "reproduce004": true
+  },
+  "scope": "Analytical radial-null completeness obstruction to finite constant-profile spatial kinetic normalization; grid checks power-law tails only, not general proof or full Einstein-matter simulation."
+}
