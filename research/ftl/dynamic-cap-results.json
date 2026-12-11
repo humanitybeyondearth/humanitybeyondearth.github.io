@@ -1,0 +1,148 @@
+{
+  "rows": [
+    {
+      "a": 0.1,
+      "delta": 0.01,
+      "maxLifetime_c_over_R0": 1.1604596790352808,
+      "maxReachableDistance_over_R0": 1.392551614842337,
+      "minimumTransitTime100_c_over_R0": 83.33333333333334,
+      "possible100": false
+    },
+    {
+      "a": 0.1,
+      "delta": 0.1,
+      "maxLifetime_c_over_R0": 3.829708431025353,
+      "maxReachableDistance_over_R0": 4.595650117230424,
+      "minimumTransitTime100_c_over_R0": 83.33333333333334,
+      "possible100": false
+    },
+    {
+      "a": 0.1,
+      "delta": 0.5,
+      "maxLifetime_c_over_R0": 10,
+      "maxReachableDistance_over_R0": 12,
+      "minimumTransitTime100_c_over_R0": 83.33333333333334,
+      "possible100": false
+    },
+    {
+      "a": 0.25,
+      "delta": 0.01,
+      "maxLifetime_c_over_R0": 0.6564551266715292,
+      "maxReachableDistance_over_R0": 0.9846826900072938,
+      "minimumTransitTime100_c_over_R0": 66.66666666666667,
+      "possible100": false
+    },
+    {
+      "a": 0.25,
+      "delta": 0.1,
+      "maxLifetime_c_over_R0": 2.1664102412362563,
+      "maxReachableDistance_over_R0": 3.249615361854384,
+      "minimumTransitTime100_c_over_R0": 66.66666666666667,
+      "possible100": false
+    },
+    {
+      "a": 0.25,
+      "delta": 0.5,
+      "maxLifetime_c_over_R0": 5.656854249492381,
+      "maxReachableDistance_over_R0": 8.485281374238571,
+      "minimumTransitTime100_c_over_R0": 66.66666666666667,
+      "possible100": false
+    },
+    {
+      "a": 0.5,
+      "delta": 0.01,
+      "maxLifetime_c_over_R0": 0.4019950248448356,
+      "maxReachableDistance_over_R0": 0.8039900496896712,
+      "minimumTransitTime100_c_over_R0": 50,
+      "possible100": false
+    },
+    {
+      "a": 0.5,
+      "delta": 0.1,
+      "maxLifetime_c_over_R0": 1.32664991614216,
+      "maxReachableDistance_over_R0": 2.65329983228432,
+      "minimumTransitTime100_c_over_R0": 50,
+      "possible100": false
+    },
+    {
+      "a": 0.5,
+      "delta": 0.5,
+      "maxLifetime_c_over_R0": 3.4641016151377544,
+      "maxReachableDistance_over_R0": 6.928203230275509,
+      "minimumTransitTime100_c_over_R0": 50,
+      "possible100": false
+    },
+    {
+      "a": 1,
+      "delta": 0.01,
+      "maxLifetime_c_over_R0": 0.23209193580705614,
+      "maxReachableDistance_over_R0": 0.6962758074211685,
+      "minimumTransitTime100_c_over_R0": 33.333333333333336,
+      "possible100": false
+    },
+    {
+      "a": 1,
+      "delta": 0.1,
+      "maxLifetime_c_over_R0": 0.7659416862050705,
+      "maxReachableDistance_over_R0": 2.297825058615212,
+      "minimumTransitTime100_c_over_R0": 33.333333333333336,
+      "possible100": false
+    },
+    {
+      "a": 1,
+      "delta": 0.5,
+      "maxLifetime_c_over_R0": 2,
+      "maxReachableDistance_over_R0": 6,
+      "minimumTransitTime100_c_over_R0": 33.333333333333336,
+      "possible100": false
+    },
+    {
+      "a": 2,
+      "delta": 0.01,
+      "maxLifetime_c_over_R0": 0.12712198865656563,
+      "maxReachableDistance_over_R0": 0.6356099432828282,
+      "minimumTransitTime100_c_over_R0": 20,
+      "possible100": false
+    },
+    {
+      "a": 2,
+      "delta": 0.1,
+      "maxLifetime_c_over_R0": 0.41952353926806063,
+      "maxReachableDistance_over_R0": 2.0976176963403033,
+      "minimumTransitTime100_c_over_R0": 20,
+      "possible100": false
+    },
+    {
+      "a": 2,
+      "delta": 0.5,
+      "maxLifetime_c_over_R0": 1.0954451150103321,
+      "maxReachableDistance_over_R0": 5.47722557505166,
+      "minimumTransitTime100_c_over_R0": 20,
+      "possible100": false
+    }
+  ],
+  "samples": [
+    {
+      "a": 1,
+      "h": 0.0001,
+      "t": 0.2560999999999881,
+      "r": 0.8999268850770188,
+      "v": -0.7953933282138645,
+      "energyError": 2.942091015256665e-15
+    },
+    {
+      "a": 1,
+      "h": 0.00005,
+      "t": 0.25604999999997996,
+      "r": 0.8999666505764891,
+      "v": -0.7952266516889013,
+      "energyError": 4.163336342344337e-15
+    }
+  ],
+  "checks": {
+    "all100Excluded": true,
+    "energyIntegral": true,
+    "convergence": true
+  },
+  "scope": "Necessary south-pole NEC only; no full dynamical Einstein solution. Bound applies to fixed lapse, static external metric and bounded homogeneous internal radius."
+}
