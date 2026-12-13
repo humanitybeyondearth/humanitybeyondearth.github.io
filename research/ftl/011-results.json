@@ -1,0 +1,61 @@
+{
+  "ell": 3.8615926778787043e-13,
+  "beta": 1,
+  "rows": [
+    {
+      "name": "Earth",
+      "m": 5.972e+24,
+      "b": 6371000,
+      "compactness": 1.3922156373309268e-9,
+      "advance_s": 2.1739077947356633e-49,
+      "restEnergy_J": 5.3673659274162754e+41,
+      "phaseAtElectronCutoff": 1.6877004272940954e-28,
+      "phaseAtInvariantMargin": 7.462481188802896e-7,
+      "curvatureExpansion": 5.1147477731059794e-48
+    },
+    {
+      "name": "Sun",
+      "m": 1.9885e+30,
+      "b": 695700000,
+      "compactness": 0.000004245197555021551,
+      "advance_s": 6.070411325460736e-48,
+      "restEnergy_J": 1.7871746729181619e+47,
+      "phaseAtElectronCutoff": 4.71272784091413e-27,
+      "phaseAtInvariantMargin": 0.000041207754391723664,
+      "curvatureExpansion": 1.3079369931945609e-48
+    },
+    {
+      "name": "optimistic compact 1m",
+      "m": 6.732954607500545e+24,
+      "b": 1,
+      "compactness": 0.01,
+      "advance_s": 9.948147534683094e-36,
+      "restEnergy_J": 6.051277821691032e+41,
+      "phaseAtElectronCutoff": 7.72318535575741e-15,
+      "phaseAtInvariantMargin": 0.002,
+      "curvatureExpansion": 1.4911898009846424e-27
+    },
+    {
+      "name": "annual energy mass",
+      "m": 6675.900336321711,
+      "b": 1,
+      "compactness": 9.915261167637644e-24,
+      "advance_s": 9.863848094057342e-57,
+      "restEnergy_J": 600000000000000000000,
+      "phaseAtElectronCutoff": 7.657739984840916e-36,
+      "phaseAtInvariantMargin": 6.297701538700495e-14,
+      "curvatureExpansion": 1.478553632728033e-48
+    }
+  ],
+  "scan": {
+    "count": 40000,
+    "max": 0.002
+  },
+  "checks": {
+    "quadrature": true,
+    "mesh": true,
+    "scan": true,
+    "physical": true,
+    "priorEllis": true
+  }
+}
