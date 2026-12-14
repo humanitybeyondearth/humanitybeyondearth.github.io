@@ -1,0 +1,73 @@
+{
+  "rows": [
+    {
+      "d": 0.000001,
+      "u": 0.0004333752574825846,
+      "negativeEnergyPerArea": 4.3337525748258456e-10,
+      "pressure": 0.0013001257724477538,
+      "minimumSupportEnergyPerArea": 1.3001257724477537e-9,
+      "plateEnergyPerArea": 136610787167.99628,
+      "minimumTotalEnergyPerArea": 136610787167.99628,
+      "normalIntegratedNullStressLower": 136610787167.99628,
+      "plateRatio": 315225165279506200000,
+      "negativeOnlyCurvature": 8.999676202434904e-47
+    },
+    {
+      "d": 1e-7,
+      "u": 4.333752574825845,
+      "negativeEnergyPerArea": 4.333752574825845e-7,
+      "pressure": 13.001257724477536,
+      "minimumSupportEnergyPerArea": 0.0000013001257724477534,
+      "plateEnergyPerArea": 136610787167.99628,
+      "minimumTotalEnergyPerArea": 136610787167.99628,
+      "normalIntegratedNullStressLower": 136610787167.99628,
+      "plateRatio": 315225165279506240,
+      "negativeOnlyCurvature": 8.999676202434904e-43
+    },
+    {
+      "d": 1e-8,
+      "u": 43337.52574825844,
+      "negativeEnergyPerArea": 0.0004333752574825844,
+      "pressure": 130012.57724477533,
+      "minimumSupportEnergyPerArea": 0.0013001257724477532,
+      "plateEnergyPerArea": 136610787167.99628,
+      "minimumTotalEnergyPerArea": 136610787167.99715,
+      "normalIntegratedNullStressLower": 136610787167.99715,
+      "plateRatio": 315225165279506.3,
+      "negativeOnlyCurvature": 8.999676202434902e-39
+    },
+    {
+      "d": 1e-9,
+      "u": 433375257.48258436,
+      "negativeEnergyPerArea": 0.4333752574825844,
+      "pressure": 1300125772.447753,
+      "minimumSupportEnergyPerArea": 1.300125772447753,
+      "plateEnergyPerArea": 136610787167.99628,
+      "minimumTotalEnergyPerArea": 136610787168.86302,
+      "normalIntegratedNullStressLower": 136610787168.86302,
+      "plateRatio": 315225165279.50635,
+      "negativeOnlyCurvature": 8.999676202434901e-35
+    }
+  ],
+  "angularScan": {
+    "count": 101101,
+    "min": 1.9999999999999991,
+    "maxResidual": 1.7763568394002505e-15
+  },
+  "delay": {
+    "A": 1,
+    "L": 100,
+    "b": 10,
+    "vacuumOnly_s": -1.432485508662363e-55,
+    "minimumComplete_s": 4.5155548122859393e-41,
+    "changeFromUnboundPlateBaseline_s": 2.864971017324726e-55
+  },
+  "checks": {
+    "reproduce003": true,
+    "forceDerivative": true,
+    "positiveMass": true,
+    "angularCancellation": true,
+    "positiveIntegratedNull": true,
+    "positiveMonopoleDelay": true
+  }
+}
